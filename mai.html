@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>林欣穎的個人網頁 - MIS 職涯規劃</title>
+    <style>
+        :root {
+            --primary-color: #2c3e50;
+            --secondary-color: #3498db;
+            --accent-color: #e74c3c;
+            --bg-color: #f4f7f6;
+            --text-color: #333;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif, "Microsoft JhengHei";
+            line-height: 1.6;
+            margin: 0;
+            padding: 0;
+            background-color: var(--bg-color);
+            color: var(--text-color);
+        }
+
+        header {
+            background: var(--primary-color);
+            color: white;
+            padding: 2rem 0;
+            text-align: center;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+
+        .container {
+            max-width: 900px;
+            margin: 2rem auto;
+            padding: 0 20px;
+        }
+
+        section {
+            background: white;
+            margin-bottom: 2rem;
+            padding: 2rem;
+            border-radius: 8px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+        }
+
+        h2 {
+            color: var(--secondary-color);
+            border-left: 5px solid var(--secondary-color);
+            padding-left: 15px;
+            margin-bottom: 1.5rem;
+        }
+
+        .profile-info {
+            display: flex;
+            justify-content: space-around;
+            flex-wrap: wrap;
+            background: #ecf0f1;
+            padding: 1.5rem;
+            border-radius: 8px;
+        }
+
+        .job-card {
+            border: 1px solid #ddd;
+            padding: 1.5rem;
+            border-radius: 8px;
+            background-color: #fffaf0;
+        }
+
+        .skill-tags {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+            margin-top: 10px;
+        }
+
+        .tag {
+            background: var(--secondary-color);
+            color: white;
+            padding: 5px 12px;
+            border-radius: 20px;
+            font-size: 0.9rem;
+        }
+
+        .future-plan ul {
+            list-style: none;
+            padding: 0;
+        }
+
+        .future-plan li {
+            margin-bottom: 15px;
+            padding-left: 30px;
+            position: relative;
+        }
+
+        .future-plan li::before {
+            content: "🚀";
+            position: absolute;
+            left: 0;
+        }
+
+        footer {
+            text-align: center;
+            padding: 2rem;
+            font-size: 0.9rem;
+            color: #777;
+        }
+
+        @media (max-width: 600px) {
+            .profile-info {
+                flex-direction: column;
+                text-align: center;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>林欣穎的個人職涯網頁</h1>
+    <p>資訊管理學系 | MIS 工程師志向</p>
+</header>
+
+<div class="container">
+    
+    <section id="about">
+        <h2>基本資料</h2>
+        <div class="profile-info">
+            <div><strong>姓名：</strong>林欣穎</div>
+            <div><strong>系級：</strong>資管二A</div>
+            <div><strong>學號：</strong>411316361</div>
+        </div>
+    </section>
+
+    <section id="target-job">
+        <h2>最有興趣的 MIS 工作</h2>
+        <div class="job-card">
+            <h3>公司名稱：樺漢科技股份有限公司 (鴻海集團)</h3>
+            <p><strong>職務名稱：</strong>《2026 實習計劃》MIS 工程師</p>
+            <p><strong>工作內容：</strong></p>
+            <ul>
+                <li>Help Desk：解決使用者軟硬體問題 (OS、Office、網路排除)。</li>
+                <li>權限管理：使用者帳號設定、角色分配與控管。</li>
+                <li>設備維運：人員電腦回收、重整、採購與配發。</li>
+                <li>資產紀錄：追蹤使用者問題並建立技術知識庫。</li>
+            </ul>
+            <p><strong>工作需求：</strong></p>
+            <div class="skill-tags">
+                <span class="tag">硬體組裝</span>
+                <span class="tag">Windows/Linux</span>
+                <span class="tag">網路概論</span>
+                <span class="tag">溝通能力</span>
+                <span class="tag">問題解決</span>
+            </div>
+        </div>
+    </section>
+
+    <section id="resume">
+        <h2>自傳與履歷</h2>
+        <p>
+            我是<strong>林欣穎</strong>，目前就讀於<strong>資管二A</strong>。在校期間，我對「資訊管理系統」與「網路基礎設施」展現了濃厚的興趣。
+            我認為 MIS 工程師不僅是修電腦的人，更是企業數位轉型的守護者。
+        </p>
+        <p>
+            <strong>為何我適合這個職位？</strong><br>
+            第一，我具備紮實的資管基礎，對於電腦軟硬體有基礎的排除能力。
+            第二，我擁有高度的服務熱忱，在面對非技術背景的同事時，能以耐心且淺顯易懂的方式溝通解決方案。
+            第三，我對新技術保持好奇，喜歡研究系統自動化腳本，能有效提升行政效率。
+        </p>
+        <blockquote>
+            「細心、負責、主動」是我的標籤，我渴望在樺漢科技的實務環境中，將理論轉化為企業維運的實戰力。
+        </blockquote>
+    </section>
+
+    <section id="future">
+        <h2>未來充實規劃</h2>
+        <div class="future-plan">
+            <ul>
+                <li>
+                    <strong>專業修課：</strong>
+                    大三將修習「系統分析與設計」與「資料庫管理系統進階」，強化對企業流程與數據架構的理解。
+                </li>
+                <li>
+                    <strong>證照考取：</strong>
+                    規劃於大三下前取得 <strong>CCNA</strong> (網路工程師) 與 <strong>LPIC-1</strong> (Linux 認證)，建立專業技術背書。
+                </li>
+                <li>
+                    <strong>研習與社團：</strong>
+                    計畫參加「IT 管理者社群交流會」與「資安論壇」，了解業界最新的虛擬化與雲端管理技術。
+                </li>
+                <li>
+                    <strong>軟實力提升：</strong>
+                    加入資管系學會或服務性社團，透過籌備活動訓練專案管理與多方溝通協調的能力。
+                </li>
+            </ul>
+        </div>
+    </section>
+
+</div>
+
+<footer>
+    <p>&copy; 2026 林欣穎 | 學號 411316361 | 職涯規劃作品</p>
+</footer>
+
+</body>
+</html>
